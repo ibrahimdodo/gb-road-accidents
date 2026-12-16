@@ -1,0 +1,6 @@
+# Raw and cleaned data: license unknown, too large for git.
+archive/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store

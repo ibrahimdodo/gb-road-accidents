@@ -1,0 +1,5 @@
+# What the app needs (and all a Hugging Face Space installs).
+pandas==3.1.2
+plotly==7.2.0
+streamlit==1.68.0
+xgboost==3.4.1  # pinned exactly: the saved model must load in the same version that trained it
