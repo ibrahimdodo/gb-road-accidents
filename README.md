@@ -5,7 +5,7 @@ Two questions, answered with 660,679 police-recorded road accidents:
 1. **Severity.** Given the conditions of an accident, how likely is it to be slight, serious or fatal?
 2. **Forecast.** How many accidents will there be on each of the next 7 days?
 
-**Full analysis:** [`code/notebook.ipynb`](code/notebook.ipynb) · **Interactive app:** [`app.py`](app.py), run locally (see [Run it](#run-it))
+**Full analysis:** [`code/notebook.ipynb`](code/notebook.ipynb) · **Live app:** [gb-road-accidents on Streamlit](https://gb-road-accidents-cv8qkd22akjhzcycjfwwba.streamlit.app) (source: [`app.py`](app.py))
 
 ## Results
 
