@@ -5,7 +5,7 @@ Two questions, answered with 660,679 police-recorded road accidents:
 1. **Severity.** Given the conditions of an accident, how likely is it to be slight, serious or fatal?
 2. **Forecast.** How many accidents will there be on each of the next 7 days?
 
-**Full analysis:** [`code/notebook.ipynb`](code/notebook.ipynb) · **Interactive app:** [`app.py`](app.py) (live link to follow)
+**Full analysis:** [`code/notebook.ipynb`](code/notebook.ipynb) · **Interactive app:** [`app.py`](app.py), run locally (see [Run it](#run-it))
 
 ## Results
 
@@ -73,7 +73,7 @@ tests/test_app.py      checks the app gives exactly the notebook's predictions
 ```bash
 python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements-train.txt
-# put accident_data.csv in archive/ (the data is not in this repository)
+# download the dataset from Kaggle (link below) and unzip it into archive/, giving archive/accident_data.csv
 jupyter nbconvert --to notebook --execute --inplace code/notebook.ipynb   # about a minute
 python -m unittest discover -s tests
 streamlit run app.py
@@ -85,4 +85,4 @@ The app alone needs only `requirements.txt` (no PyTorch).
 
 These are associations, not causes. The data has no traffic volumes, so a condition can look risky just because of where and when it occurs. `Vehicle_Type` describes one vehicle per accident, even when several were involved. There is one test year, and the data is from 2007–2010.
 
-**Data:** source link to be added.
+**Data:** [Accident Analysis Dataset](https://www.kaggle.com/datasets/deeplumiere/accident-analysis-dataset) on Kaggle, uploaded by deeplumiere. It is not included in this repository; see the Kaggle page for its license.
