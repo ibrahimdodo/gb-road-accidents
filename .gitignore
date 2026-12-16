@@ -4,3 +4,5 @@ archive/
 __pycache__/
 .ipynb_checkpoints/
 .DS_Store
+# Knowledge graph from graphify: local, rebuild with /graphify.
+graphify-out/
